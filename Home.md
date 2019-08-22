@@ -1,1 +1,6 @@
-Welcome to the Battleship wiki!
+# Battleship
+### Team:
+Louie
+Aaron
+Ben 
+Ching
