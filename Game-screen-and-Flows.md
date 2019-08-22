@@ -1,3 +1,3 @@
 # Game screen and Flows
 
-![Final](https://user-images.githubusercontent.com/54128417/63483988-7a4c0980-c4e1-11e9-94f7-73f8f8cddcc8.PNG)
+![Final](https://user-images.githubusercontent.com/54128417/63484758-1d9e1e00-c4e4-11e9-976c-2a96f8e0c419.PNG)
